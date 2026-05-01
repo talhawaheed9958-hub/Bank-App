@@ -1,0 +1,27 @@
+Route (app)
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /analytics
+├ ƒ /api/analytics
+├ ƒ /api/auth/login
+├ ƒ /api/auth/logout
+├ ƒ /api/auth/register
+├ ƒ /api/beneficiaries
+├ ƒ /api/mobile-load
+├ ƒ /api/notifications
+├ ƒ /api/scheduled-transfers
+├ ƒ /api/security
+├ ƒ /api/transactions
+├ ƒ /api/transfer
+├ ƒ /api/user
+├ ƒ /beneficiaries
+├ ƒ /dashboard
+├ ƒ /loan-calculator
+├ ƒ /mobile-load
+├ ƒ /notifications
+├ ƒ /register
+├ ƒ /scheduled-transfers
+├ ƒ /security
+├ ƒ /statement
+├ ƒ /transactions
+└ ƒ /transfer
